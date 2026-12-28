@@ -11,6 +11,10 @@
 | `portfolio/storage-labs` | Подкаталоги сервисов | Развёртывание, импорт STIX, объектное и графовое хранение |
 | `portfolio/linux-http-labs` | `nginx.conf`, `www/tasks.js` | HTTP, Basic Auth, XHR |
 | `portfolio/access-control-demo` | `Program.cs` | Программная реализация аутентификации, серверных ролей и CSRF |
+| `portfolio/applied-data-analysis` | `README.md`, `notebooks/` | Предобработка, оценка классификации, регрессия и PCA |
+| `portfolio/service-system-modeling` | `markov_example.py` | Дискретная и непрерывная цепи Маркова, связь с моделями обслуживания |
+| `portfolio/data-platform-labs` | `README.md` | Проверка переноса данных, индексации журналов и сбора метрик |
+| `portfolio/technology-market-analysis` | `README.md` | Сопоставление поставщиков по открытым данным и явным критериям |
 
 `tests/` содержит проверки численных методов, обработки данных и контроля доступа. `.github/workflows/checks.yml` запускает их автоматически на GitHub.
 
